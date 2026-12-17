@@ -1,0 +1,186 @@
+# Robin's Mac hands (Step 4). Every tool declares its ACTION LEVEL (kind):
+#   read            runs freely
+#   private_write   runs at once, one-line confirmation + "Say 'undo that' to reverse it."
+#   dangerous       preview + explicit yes first (delete event/reminder, quit app, move/rename files)
+# sandboxed = the module keeps dev writes (dry run on) inside the "Robin Test" calendar / reminders list.
+# hidden    = Robin may run it (undo, previews); the model never sees it.
+name = "macos"
+description = "Calendar, reminders, apps, system controls and files on this Mac"
+enabled = true
+server = "server.py"
+reads = ["calendar events", "reminders", "running apps", "file names (home folders only)", "wifi state", "volume"]
+writes = ["own calendar events", "own reminders", "volume", "focus", "dark mode", "open/quit apps", "move/rename files"]
+hosts = []                 # nothing goes over the network
+secrets = []
+
+[[tools]]
+name = "calendar_list"
+kind = "read"
+group = "calendar"
+tags = ["calendar", "schedule", "what's on", "on today", "on tomorrow", "this week", "what's next", "events", "agenda", "plans"]
+
+[[tools]]
+name = "calendar_create_event"
+kind = "private_write"
+group = "calendar"
+tags = ["add", "schedule", "book", "block", "session", "event", "meeting", "calendar", "appointment", "put"]
+sandboxed = true
+
+[[tools]]
+name = "calendar_edit_event"
+kind = "private_write"
+group = "calendar"
+tags = ["move", "reschedule", "push", "postpone", "rename", "change the", "event", "session"]
+sandboxed = true
+
+[[tools]]
+name = "calendar_delete_event"
+kind = "dangerous"
+group = "calendar"
+tags = ["delete", "cancel", "remove", "event", "session", "meeting"]
+sandboxed = true
+preview_tool = "macos_preview"
+channel = "your calendar"
+
+[[tools]]
+name = "calendar_free_slots"
+kind = "read"
+group = "calendar"
+tags = ["free", "busy", "available", "slot", "fit in", "gap"]
+
+[[tools]]
+name = "reminder_create"
+kind = "private_write"
+group = "reminders"
+tags = ["remind", "reminder", "don't let me forget", "to-do", "todo"]
+sandboxed = true
+
+[[tools]]
+name = "reminder_list"
+kind = "read"
+group = "reminders"
+tags = ["reminders", "to-dos", "todo list", "overdue"]
+
+[[tools]]
+name = "reminder_complete"
+kind = "private_write"
+group = "reminders"
+tags = ["done", "tick", "complete", "finished", "check off"]
+sandboxed = true
+
+[[tools]]
+name = "reminder_delete"
+kind = "dangerous"
+group = "reminders"
+tags = ["delete reminder", "remove reminder", "reminder"]
+sandboxed = true
+preview_tool = "macos_preview"
+channel = "your reminders"
+
+[[tools]]
+name = "app_open"
+kind = "private_write"
+group = "apps"
+tags = ["open", "launch", "start", "app"]
+
+[[tools]]
+name = "app_quit"
+kind = "dangerous"
+group = "apps"
+tags = ["quit", "close", "kill", "app"]
+preview_tool = "macos_preview"
+channel = "apps on this Mac"
+
+[[tools]]
+name = "app_switch"
+kind = "private_write"
+group = "apps"
+tags = ["switch to", "go to", "bring up"]
+
+[[tools]]
+name = "app_list"
+kind = "read"
+group = "apps"
+tags = ["running", "open apps", "what's open"]
+
+[[tools]]
+name = "folder_open"
+kind = "private_write"
+group = "apps"
+tags = ["folder", "finder", "downloads", "desktop", "documents"]
+
+[[tools]]
+name = "vscode_open"
+kind = "private_write"
+group = "apps"
+tags = ["vs code", "vscode", "project", "code editor"]
+
+[[tools]]
+name = "volume_set"
+kind = "private_write"
+group = "system"
+tags = ["volume", "louder", "quieter", "mute", "unmute", "sound"]
+
+[[tools]]
+name = "focus_set"
+kind = "private_write"
+group = "system"
+tags = ["focus", "do not disturb", "dnd", "notifications"]
+
+[[tools]]
+name = "wifi_status"
+kind = "read"
+group = "system"
+tags = ["wifi", "wi-fi", "internet", "network", "connected"]
+
+[[tools]]
+name = "screenshot_take"
+kind = "private_write"
+group = "system"
+tags = ["screenshot", "screen shot", "capture the screen"]
+
+[[tools]]
+name = "dark_mode_set"
+kind = "private_write"
+group = "system"
+tags = ["dark mode", "light mode", "appearance"]
+
+[[tools]]
+name = "file_search"
+kind = "read"
+group = "files"
+tags = ["find", "file", "files", "where is", "search", "pdf", "document", "resume"]
+
+[[tools]]
+name = "file_open"
+kind = "private_write"
+group = "files"
+tags = ["open the file", "open file"]
+
+[[tools]]
+name = "file_reveal"
+kind = "private_write"
+group = "files"
+tags = ["show in finder", "reveal", "where is"]
+
+[[tools]]
+name = "file_move"
+kind = "dangerous"
+group = "files"
+tags = ["move", "rename", "file"]
+preview_tool = "macos_preview"
+channel = "files on this Mac"
+
+[[tools]]
+name = "macos_undo"
+kind = "private_write"
+group = "core"
+tags = []
+hidden = true
+
+[[tools]]
+name = "macos_preview"
+kind = "read"
+group = "core"
+tags = []
+hidden = true

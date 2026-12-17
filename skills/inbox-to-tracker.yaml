@@ -1,0 +1,8 @@
+name: inbox-to-tracker
+title: Inbox to tracker
+description: A new deadline in email, WhatsApp or Moodle becomes a proposal (deadline + reminder + calendar event); saved only after your yes.
+enabled: true
+trigger: {event: new_items}
+catch_up: recheck
+uses: [new_deadlines]
+then: [propose]

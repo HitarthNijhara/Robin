@@ -1,0 +1,8 @@
+name: new-moodle-material
+title: New Moodle material
+description: New course files and announcements (after the first full mirror), one notification per sync.
+enabled: true
+trigger: {event: new_items}
+catch_up: recheck
+uses: [moodle_new]
+then: [notify]

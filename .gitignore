@@ -1,0 +1,66 @@
+# ---- secrets & local settings (secrets belong in the macOS Keychain) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+cookies*
+storage_state*.json
+
+# ---- user data (belongs in ~/Library/Application Support/Robin/) ----
+*.db
+*.db-journal
+*.sqlite*
+ChatStorage*
+browser-profile/
+snapshots/
+recordings/
+logs/
+*.log
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+robin-backup-*.zip
+
+# images only allowed in docs/ and app/assets/
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.gif
+*.webp
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.svg
+!app/assets/**
+
+# ---- personal docs (never committed) ----
+docs/private/
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# ---- model files ----
+models/
+*.gguf
+*.bin
+*.onnx
+*.safetensors
+*.pt
+*.mlmodel
+
+# ---- mac / tools ----
+.DS_Store
+.claude/worktrees/
+
+# Apple helper build output
+apple/build/

@@ -1,0 +1,25 @@
+{
+  "_note": "FAKE sent emails for the style tests: some short ones typed by hand, some polished ones written with an AI tool. Names and addresses are made up.",
+  "typed": [
+    {"to": "prof.placeholder@example.edu", "type": "professor",
+     "body": "Respected Sir,\nI've uploaded the lab 2 report on the portal. Could you check if it went through?\nThank you,\nSam Test"},
+    {"to": "prof.placeholder@example.edu", "type": "professor",
+     "body": "Respected Sir,\nI was unwell on Monday so I missed the quiz. Can I take it this week?\nThank you,\nSam Test"},
+    {"to": "prof.example@example.edu", "type": "professor",
+     "body": "Respected Sir,\nwhat time are office hours tomorrow? I have a doubt in question 3.\nThank you,\nSam Test"},
+    {"to": "alex.ta@example.edu", "type": "TA",
+     "body": "Hi Alex,\ndone with the assignment, I'll submit it tonight.\nThanks,\nSam"},
+    {"to": "academic.office@example.edu", "type": "admin",
+     "body": "Hello,\nmy bonafide certificate isn't ready yet, can you check once?\nThanks,\nSam Test"}
+  ],
+  "ai": [
+    {"to": "prof.placeholder@example.edu", "type": "professor",
+     "body": "Dear Professor Placeholder,\nI hope this email finds you well. I am writing to request an extension for the upcoming assignment, as I have been unwell over the past week and was unable to make sufficient progress. Additionally, I have attached a medical certificate for your reference. I would greatly appreciate your understanding in this matter, and I am committed to submitting high-quality work.\nThank you for your time and consideration.\nBest regards,\nSam Test"},
+    {"to": "prof.example@example.edu", "type": "professor",
+     "body": "Dear Professor Example,\nI hope this email finds you well. I am writing to inquire about the possibility of joining your research group this summer. Additionally, I have long been fascinated by the intersection of robotics and control systems, and I believe this opportunity would be invaluable. Please do not hesitate to contact me if you require any further information.\nThank you for your time and consideration.\nBest regards,\nSam Test"},
+    {"to": "prof.placeholder@example.edu", "type": "professor",
+     "body": "Dear Professor Placeholder,\nI am writing to sincerely apologize for missing the lab session on Thursday. Additionally, I wanted to take a moment to clarify that it was due to a family emergency. I look forward to hearing from you regarding a possible makeup session.\nThank you for your time and consideration.\nBest regards,\nSam Test"},
+    {"to": "academic.office@example.edu", "type": "admin",
+     "body": "Dear Sir/Madam,\nI am writing to request a copy of my bonafide certificate for a scholarship application. Additionally, I would greatly appreciate it if this could be processed at your earliest convenience. Please let me know if you need any further information.\nThank you for your time and consideration.\nBest regards,\nSam Test"}
+  ]
+}

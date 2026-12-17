@@ -1,0 +1,8 @@
+name: grade-posted
+title: Grade posted
+description: A new or changed Moodle grade, with the feedback if there is any.
+enabled: true
+trigger: {event: new_items}
+catch_up: recheck
+uses: [grades]
+then: [notify]

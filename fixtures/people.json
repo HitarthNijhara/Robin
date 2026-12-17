@@ -1,0 +1,5 @@
+[
+  {"name": "Sam Test", "role": "student", "email": "sam.test@example.com", "phone": "+91 00000 00001"},
+  {"name": "Prof. Placeholder", "role": "professor", "email": "prof.placeholder@example.edu", "phone": "+91 00000 00002"},
+  {"name": "Alex Example", "role": "classmate", "email": "alex@example.com", "phone": "+91 00000 00003"}
+]

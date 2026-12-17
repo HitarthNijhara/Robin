@@ -1,0 +1,12 @@
+# gitleaks: default rules + skip local caches that git ignores anyway
+# (Python bytecode caches re-join the split-up fake keys used in tests).
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "local caches and virtualenvs (gitignored, never committed)"
+paths = [
+  '''(^|/)__pycache__/''',
+  '''(^|/)\.pytest_cache/''',
+  '''(^|/)\.venv/''',
+]

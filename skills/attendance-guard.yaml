@@ -1,0 +1,9 @@
+name: attendance-guard
+title: Attendance guard
+description: Warns when a course is below your attendance target, from the numbers you give me (or Moodle, if it shares them).
+enabled: false
+trigger: {daily: "20:00"}
+catch_up: none
+uses: [attendance]
+params: {margin: 1}
+then: [notify]

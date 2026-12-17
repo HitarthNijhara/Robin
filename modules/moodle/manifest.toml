@@ -1,0 +1,47 @@
+# Robin's Moodle module (Step 7): READ-ONLY. Never submits, uploads, posts or changes anything on Moodle.
+# Every tool is HIDDEN: Robin's core syncs a snapshot every 3 hours (+ /sync) into its own tables and answers from
+# them (core/moodle). Network: only your Moodle host (from `robin setup moodle`). Secrets: only from your Keychain.
+name = "moodle"
+description = "Read your Moodle (calendar export + the official mobile web service, read functions only)"
+enabled = true
+server = "server.py"
+reads = ["calendar export (.ics)", "courses (current and past)", "sections, pages, labels, books, links, folders",
+         "assignments + briefs + your submission status, grade and feedback", "quizzes + your best grade",
+         "grades + weights + feedback", "attendance (if the plugin is open to students)", "forums + announcements",
+         "teachers/TAs only (never the student list)",
+         "course files via webservice/pluginfile.php, downloaded into Robin's data folder (moodle/files)"]
+writes = []                # nothing, ever
+hosts = ["{moodle_host}"]  # filled from setup (your Moodle's address)
+secrets = ["moodle_token", "moodle_calendar_url"]
+
+[[tools]]
+name = "moodle_status"
+kind = "read"
+group = "moodle"
+hidden = true
+
+[[tools]]
+name = "moodle_snapshot"
+kind = "read"
+group = "moodle"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "moodle_download"
+kind = "read"              # fetches course files into Robin's own data folder; nothing is sent or changed on Moodle
+group = "moodle"
+hidden = true
+
+[[tools]]
+name = "moodle_courses"
+kind = "read"
+group = "moodle"
+hidden = true
+
+[[tools]]
+name = "moodle_contents"
+kind = "read"
+group = "moodle"
+hidden = true
+outside_content = true

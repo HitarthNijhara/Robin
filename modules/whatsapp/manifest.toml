@@ -1,0 +1,62 @@
+# Robin's WhatsApp module (Step 6): the official WhatsApp Mac app.
+# Every tool here is HIDDEN: Robin's core wraps them in the shared message tools the model sees (core/messaging.py,
+# channel="whatsapp"). Action levels: read = reading chats (read-only database) · external_write = sending (only after
+# your full "yes" in Robin's preview; with dry run on, only a test to your own number).
+name = "whatsapp"
+description = "Read chats (read-only) and, after a yes, send text through the WhatsApp Mac app"
+enabled = true
+server = "server.py"
+reads = ["WhatsApp's local database, read-only (chats, messages, contact names; media by type only)"]
+writes = ["a text message in a chat (after an explicit yes); groups only via WhatsApp's own picker"]
+hosts = []                 # the app syncs itself; this module never touches the network
+secrets = []
+
+[[tools]]
+name = "wa_status"
+kind = "read"
+group = "whatsapp"
+hidden = true
+
+[[tools]]
+name = "wa_chats"
+kind = "read"
+group = "whatsapp"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "wa_find"
+kind = "read"
+group = "whatsapp"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "wa_messages"
+kind = "read"
+group = "whatsapp"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "wa_search"
+kind = "read"
+group = "whatsapp"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "wa_sent"
+kind = "read"
+group = "whatsapp"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "wa_send"
+kind = "external_write"
+group = "whatsapp"
+hidden = true
+recipient_arg = "phone"
+body_arg = "text"
+channel = "WhatsApp"

@@ -1,0 +1,62 @@
+# Robin's Mail module (Step 5): the Mac Mail app (college Microsoft 365 + Gmail through Internet Accounts).
+# Every tool here is HIDDEN: Robin's core wraps them in the email tools the model sees (core/mail/tools.py).
+# Action levels: read = reading mail · private_write = a draft in your own Drafts · external_write = sending
+# (only after your explicit yes in Robin's preview; with dry run on, only a test-send to your own address).
+name = "mail"
+description = "Read, search, draft and (after a yes) send email through the Mac Mail app"
+enabled = true
+server = "server.py"
+reads = ["mail accounts (names, own addresses)", "inbox + sent headers", "email bodies when asked"]
+writes = ["drafts in Mail", "sent email (after an explicit yes)"]
+hosts = []                 # Mail itself syncs; this module never touches the network
+secrets = []
+
+[[tools]]
+name = "mail_status"
+kind = "read"
+group = "email"
+hidden = true
+
+[[tools]]
+name = "mail_headers"
+kind = "read"
+group = "email"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "mail_search"
+kind = "read"
+group = "email"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "mail_message"
+kind = "read"
+group = "email"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "mail_sent"
+kind = "read"
+group = "email"
+hidden = true
+outside_content = true
+
+[[tools]]
+name = "mail_save_draft"
+kind = "private_write"
+group = "email"
+hidden = true
+
+[[tools]]
+name = "mail_send"
+kind = "external_write"
+group = "email"
+hidden = true
+recipient_arg = "to"
+subject_arg = "subject"
+body_arg = "body"
+channel = "email (Mail app)"

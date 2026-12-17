@@ -1,0 +1,30 @@
+# Runs before every commit. Install once with:  uv run pre-commit install
+# Run on everything:                            uv run pre-commit run --all-files
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+
+  - repo: local
+    hooks:
+      - id: personal-info
+        name: block personal info (emails, phone numbers, /Users/<name>/ paths, private denylist)
+        entry: python scripts/check_personal_info.py
+        language: python
+        types: [text]
+        exclude: ^uv\.lock$
+
+      - id: no-env-secrets
+        name: block committing .env, databases, keys or session files
+        entry: "files that must never be committed:"
+        language: fail
+        files: (^|/)(\.env(\..*)?|.*\.(db|sqlite3?|pem|key|p12)|storage_state.*\.json|cookies.*|ChatStorage.*)$
+        exclude: ^\.env\.example$
+
+      - id: pytest
+        name: tests (uv run pytest)
+        entry: uv run --frozen pytest -q
+        language: system
+        pass_filenames: false
+        always_run: true

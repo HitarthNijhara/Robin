@@ -1,0 +1,8 @@
+name: morning-briefing
+title: Morning briefing
+description: Deadlines, questions waiting for you, plans and important mail, plus anything held during quiet hours.
+enabled: true
+trigger: {daily: "08:30"}
+catch_up: within_3h
+uses: [briefing]
+then: [notify]

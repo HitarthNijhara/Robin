@@ -1,0 +1,542 @@
+{
+ "_note": "100% FAKE but realistic Hinglish DM snippets (no real people). Each: earlier messages for context, the message to read, regexes its English meaning must match, emotions accepted (any, substring).",
+ "cases": [
+  {
+   "id": 1,
+   "context": [
+    "A: kal viva hai aur kuch nahi padha",
+    "B: bhai tu toh gaya 💀"
+   ],
+   "message": "A: 😭🙏🏻",
+   "meaning": [
+    "help|spare|save|pray|dying|doomed|haha|lol|laugh|please|dead"
+   ],
+   "emotion": [
+    "laugh",
+    "pleading",
+    "playful",
+    "joking",
+    "begging",
+    "panic",
+    "nervous",
+    "dramatic"
+   ]
+  },
+  {
+   "id": 2,
+   "context": [
+    "A: tune mera charger le liya?"
+   ],
+   "message": "B: bhai rehne de 😭",
+   "meaning": [
+    "forget|leave|never ?mind|let it|drop"
+   ],
+   "emotion": [
+    "laugh",
+    "teas",
+    "playful",
+    "joking",
+    "amused"
+   ]
+  },
+  {
+   "id": 3,
+   "context": [
+    "A: notes bhej de pls"
+   ],
+   "message": "B: haan haan bhejta hu",
+   "meaning": [
+    "send|sending"
+   ],
+   "emotion": [
+    "reluctant",
+    "impatient",
+    "dismissive",
+    "noncommittal",
+    "annoyed",
+    "brush"
+   ]
+  },
+  {
+   "id": 4,
+   "context": [
+    "A: bro DSA notes share kar dena"
+   ],
+   "message": "B: yea ill do it",
+   "meaning": [
+    "do it|will|share"
+   ],
+   "emotion": [
+    "noncommittal",
+    "neutral",
+    "polite",
+    "casual",
+    "vague",
+    "agree"
+   ]
+  },
+  {
+   "id": 5,
+   "context": [
+    "A: maine Kabir se notes le liye"
+   ],
+   "message": "B: chal rehne de phir",
+   "meaning": [
+    "never ?mind|forget|leave|fine|okay then|let it"
+   ],
+   "emotion": [
+    "let down",
+    "disappoint",
+    "hurt",
+    "resign",
+    "annoyed",
+    "sad",
+    "dismissive"
+   ]
+  },
+  {
+   "id": 6,
+   "context": [
+    "A: sorry yaar late ho gaya"
+   ],
+   "message": "B: koi na 👍",
+   "meaning": [
+    "no (?:problem|worries)|it'?s (?:ok|fine|alright)|don'?t worry|fine"
+   ],
+   "emotion": [
+    "reassur",
+    "forgiv",
+    "neutral",
+    "friendly",
+    "calm",
+    "okay"
+   ]
+  },
+  {
+   "id": 7,
+   "context": [
+    "A: maine tera assignment copy kar liya"
+   ],
+   "message": "B: wah bete 🙂",
+   "meaning": [
+    "wow|great|nice|well done|good job"
+   ],
+   "emotion": [
+    "sarcas",
+    "annoyed",
+    "passive",
+    "irritat",
+    "mock"
+   ]
+  },
+  {
+   "id": 8,
+   "context": [
+    "A: party kab de raha hai?"
+   ],
+   "message": "B: chup kar 😂",
+   "meaning": [
+    "shut up|quiet|stop"
+   ],
+   "emotion": [
+    "laugh",
+    "playful",
+    "teas",
+    "joking",
+    "amused"
+   ]
+  },
+  {
+   "id": 9,
+   "context": [
+    "A: tu aa raha hai na kal?"
+   ],
+   "message": "B: dekhte hai",
+   "meaning": [
+    "see|maybe|not sure"
+   ],
+   "emotion": [
+    "noncommittal",
+    "unsure",
+    "evasive",
+    "hesitant",
+    "vague",
+    "reluctant"
+   ]
+  },
+  {
+   "id": 10,
+   "context": [
+    "A: maine 3 msg kiye reply kyu nahi kiya"
+   ],
+   "message": "B: k",
+   "meaning": [
+    "\\bok|okay|fine"
+   ],
+   "emotion": [
+    "cold",
+    "annoyed",
+    "dismissive",
+    "curt",
+    "irritat",
+    "upset"
+   ]
+  },
+  {
+   "id": 11,
+   "context": [
+    "A: aaj ka quiz kaisa gaya?"
+   ],
+   "message": "B: mat puch yaar 😩",
+   "meaning": [
+    "don'?t ask"
+   ],
+   "emotion": [
+    "frustrat",
+    "upset",
+    "exhaust",
+    "disappoint",
+    "stress",
+    "dramatic",
+    "tired",
+    "sad"
+   ]
+  },
+  {
+   "id": 12,
+   "context": [
+    "A: mai top kar gaya 🔥"
+   ],
+   "message": "B: treat de ab 😏",
+   "meaning": [
+    "treat|party"
+   ],
+   "emotion": [
+    "playful",
+    "teas",
+    "excited",
+    "happy",
+    "joking",
+    "demanding"
+   ]
+  },
+  {
+   "id": 13,
+   "context": [
+    "A: kahan hai tu? 2 ghante se wait kar raha"
+   ],
+   "message": "B: bas aa gaya bhai 5 min",
+   "meaning": [
+    "almost|nearly|on (?:my|the) way|coming|5 min"
+   ],
+   "emotion": [
+    "apolog",
+    "hurried",
+    "rushed",
+    "reassur",
+    "guilty",
+    "neutral"
+   ]
+  },
+  {
+   "id": 14,
+   "context": [
+    "A: tera crush aaj library mein tha 👀"
+   ],
+   "message": "B: chup 😳",
+   "meaning": [
+    "shut up|quiet|stop"
+   ],
+   "emotion": [
+    "embarrass",
+    "shy",
+    "flustered",
+    "blush",
+    "playful",
+    "teas"
+   ]
+  },
+  {
+   "id": 15,
+   "context": [
+    "A: bhai pls proxy laga de 🙏🙏"
+   ],
+   "message": "B: pakka last time",
+   "meaning": [
+    "last time|final|only this"
+   ],
+   "emotion": [
+    "reluctant",
+    "warning",
+    "annoyed",
+    "agree",
+    "grudging",
+    "teas"
+   ]
+  },
+  {
+   "id": 16,
+   "context": [
+    "A: yaar mera mood off hai"
+   ],
+   "message": "B: kya hua? bata na",
+   "meaning": [
+    "what happened|tell me"
+   ],
+   "emotion": [
+    "concern",
+    "support",
+    "caring",
+    "worried",
+    "empath"
+   ]
+  },
+  {
+   "id": 17,
+   "context": [
+    "A: result aa gaya, back lag gayi"
+   ],
+   "message": "B: tension mat le, ho jayega",
+   "meaning": [
+    "don'?t worry|it'?ll (?:be|work)|will be (?:ok|fine)"
+   ],
+   "emotion": [
+    "support",
+    "reassur",
+    "comfort",
+    "encourag",
+    "caring"
+   ]
+  },
+  {
+   "id": 18,
+   "context": [
+    "A: tune mujhe seen pe chhod diya"
+   ],
+   "message": "B: arre sorry, class mein tha",
+   "meaning": [
+    "sorry"
+   ],
+   "emotion": [
+    "apolog",
+    "defensive",
+    "guilty",
+    "explain"
+   ]
+  },
+  {
+   "id": 19,
+   "context": [
+    "A: kya kar rahi ho? 🥺"
+   ],
+   "message": "B: kuch nahi, tum batao 😏",
+   "meaning": [
+    "nothing|you tell|what about you"
+   ],
+   "emotion": [
+    "flirt",
+    "playful",
+    "teas",
+    "coy",
+    "warm"
+   ]
+  },
+  {
+   "id": 20,
+   "context": [
+    "A: maine tujhe kitni baar bola tha"
+   ],
+   "message": "B: haan haan pata hai, lecture mat de",
+   "meaning": [
+    "know|lecture"
+   ],
+   "emotion": [
+    "annoyed",
+    "irritat",
+    "defensive",
+    "dismissive",
+    "impatient"
+   ]
+  },
+  {
+   "id": 21,
+   "context": [
+    "A: beta khana kha liya?"
+   ],
+   "message": "B: haan mumma kha liya",
+   "meaning": [
+    "ate|eaten|had"
+   ],
+   "emotion": [
+    "neutral",
+    "reassur",
+    "warm",
+    "dutiful",
+    "calm",
+    "affection"
+   ]
+  },
+  {
+   "id": 22,
+   "context": [
+    "A: beta kab aa rahe ho ghar?"
+   ],
+   "message": "B: dekhta hu mumma, exams hai",
+   "meaning": [
+    "see|exam"
+   ],
+   "emotion": [
+    "noncommittal",
+    "evasive",
+    "apolog",
+    "hesitant",
+    "busy",
+    "unsure"
+   ]
+  },
+  {
+   "id": 23,
+   "context": [
+    "A: maine tera favourite gaana bheja"
+   ],
+   "message": "B: hayee 🫶",
+   "meaning": [
+    "aww|love|sweet|cute"
+   ],
+   "emotion": [
+    "affection",
+    "warm",
+    "touched",
+    "happy",
+    "love",
+    "sweet"
+   ]
+  },
+  {
+   "id": 24,
+   "context": [
+    "A: aaj gym chalega?"
+   ],
+   "message": "B: pak gaya hu yaar aaj nahi",
+   "meaning": [
+    "(?:not|no) today|tired|fed up|can'?t today"
+   ],
+   "emotion": [
+    "tired",
+    "exhaust",
+    "fed up",
+    "refus",
+    "low"
+   ]
+  },
+  {
+   "id": 25,
+   "context": [
+    "A: maine notes de diye na tujhe?"
+   ],
+   "message": "B: haan thanks bhai, life saver 🙏",
+   "meaning": [
+    "thank|life ?saver|saved"
+   ],
+   "emotion": [
+    "grateful",
+    "thank",
+    "appreciat",
+    "relieved",
+    "warm"
+   ]
+  },
+  {
+   "id": 26,
+   "context": [
+    "A: bhai tera project kitna hua?"
+   ],
+   "message": "B: kuch bhi nahi hua 💀 kal submission hai",
+   "meaning": [
+    "nothing|not done|tomorrow"
+   ],
+   "emotion": [
+    "panic",
+    "stress",
+    "laugh",
+    "anxious",
+    "dramatic",
+    "self-deprecat",
+    "nervous",
+    "worried"
+   ]
+  },
+  {
+   "id": 27,
+   "context": [
+    "A: tu hamesha late aata hai"
+   ],
+   "message": "B: haan toh? 🙃",
+   "meaning": [
+    "so what|and\\??|yeah,? so"
+   ],
+   "emotion": [
+    "sarcas",
+    "defiant",
+    "dismissive",
+    "cheeky",
+    "annoyed",
+    "teas"
+   ]
+  },
+  {
+   "id": 28,
+   "context": [
+    "A: kal ka plan cancel?"
+   ],
+   "message": "B: haan yaar sorry, ghar pe kuch scene hai",
+   "meaning": [
+    "cancel|sorry|home"
+   ],
+   "emotion": [
+    "apolog",
+    "regret",
+    "sorry",
+    "awkward",
+    "evasive"
+   ]
+  },
+  {
+   "id": 29,
+   "context": [
+    "A: tu mujhse naraz hai kya?"
+   ],
+   "message": "B: nahi yaar, bas thoda busy tha",
+   "meaning": [
+    "not (?:upset|angry|mad)|no|busy"
+   ],
+   "emotion": [
+    "reassur",
+    "apolog",
+    "evasive",
+    "neutral",
+    "calm",
+    "defensive"
+   ]
+  },
+  {
+   "id": 30,
+   "context": [
+    "A: bhai mera birthday yaad hai na?"
+   ],
+   "message": "B: arre bhool gaya 😭🙏🏻 happy birthday!!",
+   "meaning": [
+    "forgot|happy birthday"
+   ],
+   "emotion": [
+    "apolog",
+    "sheepish",
+    "guilty",
+    "laugh",
+    "embarrass",
+    "playful",
+    "warm"
+   ]
+  }
+ ]
+}

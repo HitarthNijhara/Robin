@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/Library/Application Support/Robin/**)",
+      "Edit(~/Library/Application Support/Robin/**)",
+      "Read(./.env)",
+      "Read(~/Library/Group Containers/*WhatsApp*/**)",
+      "Read(~/Library/Group Containers/*whatsapp*/**)",
+      "Read(~/Library/Containers/*WhatsApp*/**)",
+      "Read(~/Library/Containers/*whatsapp*/**)",
+      "Read(~/Library/Application Support/WhatsApp/**)",
+      "Read(**/ChatStorage*)",
+      "Read(~/Library/Group Containers/**)",
+      "Read(~/Library/Messages/**)",
+      "Read(~/Library/Mail/**)",
+      "Read(~/Library/Keychains/**)",
+      "Bash(security find-generic-password*)",
+      "Bash(security find-internet-password*)",
+      "Bash(security dump-keychain*)",
+      "Bash(security export*)",
+      "Bash(*Application Support/Robin*)",
+      "Bash(*Group Containers*)",
+      "Bash(*Library/Messages*)",
+      "Bash(*Library/Mail*)",
+      "Bash(*Library/Keychains*)",
+      "Bash(*Containers/*WhatsApp*)",
+      "Bash(*Containers/*whatsapp*)",
+      "Bash(*Application Support/WhatsApp*)",
+      "Bash(*ChatStorage*)",
+      "Bash(cat .env*)",
+      "Bash(head .env*)",
+      "Bash(tail .env*)",
+      "Bash(less .env*)",
+      "Bash(more .env*)",
+      "Bash(grep * .env)",
+      "Bash(cp .env *)"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+METHOD:PUBLISH
+PRODID:-//Moodle Pty Ltd//NONSGML Moodle Version 2023100900//EN
+VERSION:2.0
+BEGIN:VEVENT
+UID:9001@example.edu
+SUMMARY:Lab-1: Pointers is due
+DESCRIPTION:Submit your pointers lab on the course page.
+CLASS:PUBLIC
+DTSTAMP:{@now}
+DTSTART:{@+1d23:59}
+DTEND:{@+1d23:59}
+CATEGORIES:CS101
+END:VEVENT
+BEGIN:VEVENT
+UID:9002@example.edu
+SUMMARY:Quiz 2 closes
+DTSTAMP:{@now}
+DTSTART:{@+3d18:00}
+DTEND:{@+3d18:00}
+CATEGORIES:CS101
+END:VEVENT
+BEGIN:VEVENT
+UID:9003@example.edu
+SUMMARY:Cell Biology Report is due
+DTSTAMP:{@now}
+DTSTART:{@+5d17:00}
+DTEND:{@+5d17:00}
+CATEGORIES:BIO110
+END:VEVENT
+BEGIN:VEVENT
+UID:9004@example.edu
+SUMMARY:Guest lecture: Behavioural Economics
+DESCRIPTION:In the main auditorium\, all welcome.
+DTSTAMP:{@now}
+DTSTART:{@+2d16:00}
+DTEND:{@+2d17:30}
+CATEGORIES:ECO101
+END:VEVENT
+BEGIN:VEVENT
+UID:9005@example.edu
+SUMMARY:Semester fee payment deadline
+DTSTAMP:{@now}
+DTSTART:{@+4d23:59}
+DTEND:{@+4d23:59}
+END:VEVENT
+END:VCALENDAR

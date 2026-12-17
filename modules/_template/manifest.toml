@@ -1,0 +1,22 @@
+# Every module declares exactly what it may do. The core refuses anything not listed here.
+name = "template"
+description = "Example module: copy this folder to start a new integration"
+enabled = false            # the template is never offered to the model; set true in real modules
+server = "server.py"
+reads = ["notes"]          # what kinds of data it reads
+writes = ["notes"]         # what it can change/send
+hosts = []                 # network hosts it needs, e.g. ["{moodle_host}"] (filled from setup)
+secrets = []               # Keychain secret names it may use, e.g. ["moodle_token"]
+
+[[tools]]
+name = "template_list_notes"
+kind = "read"
+outside_content = true     # results come from outside: treated as untrusted data
+
+[[tools]]
+name = "template_send_note"
+kind = "external_write"    # action level: read / private_write / external_write / dangerous (see core/tools/base.py)
+                           # external_write + dangerous → always through the safety gate
+recipient_arg = "to"       # shown as "to:" in the preview box
+body_arg = "text"          # shown in full in the preview box
+channel = "note (template)"

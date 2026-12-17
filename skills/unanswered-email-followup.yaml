@@ -1,0 +1,9 @@
+name: unanswered-email-followup
+title: Unanswered email follow-up
+description: Emails that asked you something and have waited over 2 days.
+enabled: true
+trigger: {weekdays: "18:00"}
+catch_up: none
+uses: [unanswered]
+params: {days: 2}
+then: [notify]

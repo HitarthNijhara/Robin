@@ -1,0 +1,9 @@
+name: deadline-alerts
+title: Deadline alerts
+description: Anything due in the next 24 hours that isn't done or submitted (checked against current data).
+enabled: true
+trigger: {every: "2h"}
+catch_up: recheck
+uses: [deadlines]
+params: {hours: 24}
+then: [notify]
