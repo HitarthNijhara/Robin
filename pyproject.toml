@@ -15,7 +15,7 @@ dependencies = [
     "pyobjc-framework-contacts>=11 ; sys_platform == 'darwin'",
     "pyobjc-framework-eventkit>=11 ; sys_platform == 'darwin'",
     "pyobjc-framework-quartz>=11 ; sys_platform == 'darwin'",
-    "pyyaml>=6",
+    "pyyaml>=6.0.5",
     "rich>=15.0.0",
     "sqlite-vec>=0.1.9",
 ]
